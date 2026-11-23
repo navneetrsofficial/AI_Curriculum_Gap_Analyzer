@@ -43,6 +43,13 @@ def on_startup():
     for attempt in range(1, max_retries + 1):
         try:
             Base.metadata.create_all(bind=engine)
+            from sqlalchemy import text
+            with engine.connect() as conn:
+                try:
+                    conn.execute(text("ALTER TABLE course_outcomes ADD COLUMN IF NOT EXISTS completed VARCHAR(20) DEFAULT 'Yes'"))
+                    conn.commit()
+                except Exception:
+                    pass
             break
         except Exception as e:
             if attempt == max_retries:
