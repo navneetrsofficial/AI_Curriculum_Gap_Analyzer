@@ -10,13 +10,19 @@ elif db_url.startswith("postgresql://") and not db_url.startswith("postgresql+")
     db_url = db_url.replace("postgresql://", "postgresql+psycopg2://", 1)
 
 # For SQLite, check_same_thread is required to allow multiple threads in FastAPI
-connect_args = {"check_same_thread": False} if db_url.startswith("sqlite") else {}
+is_sqlite = db_url.startswith("sqlite")
+connect_args = {"check_same_thread": False} if is_sqlite else {}
 
-engine = create_engine(
-    db_url,
-    connect_args=connect_args,
-    echo=False
-)
+engine_kwargs = {
+    "connect_args": connect_args,
+    "echo": False,
+}
+if not is_sqlite:
+    # Recycle and pre-ping pooled connections for serverless Postgres (e.g., Neon)
+    engine_kwargs["pool_pre_ping"] = True
+    engine_kwargs["pool_recycle"] = 300
+
+engine = create_engine(db_url, **engine_kwargs)
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 

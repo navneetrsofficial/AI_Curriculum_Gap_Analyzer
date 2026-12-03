@@ -1,9 +1,3 @@
-databases:
-  - name: curriculum-db
-    databaseName: curriculum_gap
-    user: curriculum_user
-    plan: free
-
 services:
   # 1. FastAPI Backend Web Service
   - type: web
@@ -15,9 +9,7 @@ services:
     healthCheckPath: /
     envVars:
       - key: DATABASE_URL
-        fromDatabase:
-          name: curriculum-db
-          property: connectionString
+        sync: false
       - key: ENVIRONMENT
         value: production
       - key: PYTHONPATH
