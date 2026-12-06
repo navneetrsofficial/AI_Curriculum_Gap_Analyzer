@@ -96,7 +96,7 @@ export const LandingPage: React.FC = () => {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold">
                 <Cpu className="w-3.5 h-3.5 text-cyan-400" />
-                <span>Smart India Hackathon 2024–2025 Innovation Project</span>
+                <span>Explainable AI Curriculum & Career Alignment Platform</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">

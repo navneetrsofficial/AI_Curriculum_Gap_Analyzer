@@ -38,14 +38,14 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
       {isOpen && (
         <div
           onClick={onClose}
-          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm md:hidden"
+          className="fixed inset-0 top-16 z-30 bg-black/60 backdrop-blur-sm md:hidden"
         />
       )}
 
       {/* Sidebar container */}
       <aside
         className={clsx(
-          'fixed md:sticky top-16 z-40 h-[calc(100vh-4rem)] w-64 border-r border-slate-800 bg-navy-950 flex flex-col justify-between transition-transform duration-200 ease-in-out md:translate-x-0',
+          'fixed md:sticky top-16 z-40 md:z-30 h-[calc(100vh-4rem)] w-64 shrink-0 border-r border-slate-800 bg-navy-950 flex flex-col justify-between transition-transform duration-200 ease-in-out md:translate-x-0',
           isOpen ? 'translate-x-0' : '-translate-x-full'
         )}
       >
@@ -91,15 +91,15 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
           })}
         </div>
 
-        {/* Faculty presentation footer card */}
+        {/* Platform overview footer card */}
         <div className="p-4 border-t border-slate-800/80 bg-navy-900/40">
           <div className="p-3 rounded-xl bg-gradient-to-br from-brand-950/80 to-navy-900 border border-brand-500/20">
             <div className="flex items-center justify-between text-xs text-brand-300 font-semibold mb-1">
-              <span>Smart India Hackathon</span>
-              <span className="text-[10px] px-1.5 py-0.5 rounded bg-brand-500/20">B.Tech CSE</span>
+              <span>Explainable AI Core</span>
+              <span className="text-[10px] px-1.5 py-0.5 rounded bg-brand-500/20">NLP Engine</span>
             </div>
             <p className="text-[11px] text-slate-400 leading-relaxed">
-              Explainable NLP Skill Mapping & Deterministic Planning Prototype.
+              Explainable NLP Skill Mapping & Deterministic Planning Engine.
             </p>
           </div>
         </div>

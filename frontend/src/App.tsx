@@ -40,27 +40,29 @@ export function App() {
         <div className="flex-1 flex max-w-full">
           <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
 
-          <main className="flex-1 min-w-0 p-4 md:p-8 overflow-y-auto max-w-7xl mx-auto w-full">
-            <Routes>
-              <Route path="/" element={<LandingPage />} />
-              <Route path="/dashboard" element={<Dashboard />} />
-              <Route path="/curricula" element={<CurriculaPage />} />
-              <Route path="/roles" element={<RolesPage />} />
-              <Route path="/assessment" element={<AssessmentPage />} />
-              <Route path="/analysis" element={<GapAnalysisPage />} />
-              <Route path="/roadmap" element={<RoadmapPage />} />
-              <Route path="/evaluation" element={<EvaluationLab />} />
-              <Route path="/settings" element={<SettingsPage />} />
-            </Routes>
-          </main>
-        </div>
+          <div className="flex-1 flex flex-col min-w-0">
+            <main className="flex-1 min-w-0 p-4 md:p-8 max-w-7xl mx-auto w-full">
+              <Routes>
+                <Route path="/" element={<LandingPage />} />
+                <Route path="/dashboard" element={<Dashboard />} />
+                <Route path="/curricula" element={<CurriculaPage />} />
+                <Route path="/roles" element={<RolesPage />} />
+                <Route path="/assessment" element={<AssessmentPage />} />
+                <Route path="/analysis" element={<GapAnalysisPage />} />
+                <Route path="/roadmap" element={<RoadmapPage />} />
+                <Route path="/evaluation" element={<EvaluationLab />} />
+                <Route path="/settings" element={<SettingsPage />} />
+              </Routes>
+            </main>
 
-        {/* Global Footer */}
-        <footer className="border-t border-slate-800/80 bg-navy-950 py-4 px-6 text-center text-xs text-slate-500">
-          <p>
-            AI Curriculum Gap Analyzer © 2024–2025 • Third-Year B.Tech CSE Innovation Project • JSPM University / Autonomous Curriculum
-          </p>
-        </footer>
+            {/* Global Footer */}
+            <footer className="border-t border-slate-800/80 bg-navy-950 py-4 px-6 text-center text-xs text-slate-500">
+              <p>
+                AI Curriculum Gap Analyzer © 2024–2025 • Career-Aligned Skill Gap Analysis & Personalized Learning Roadmap
+              </p>
+            </footer>
+          </div>
+        </div>
       </div>
     </BrowserRouter>
   );

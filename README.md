@@ -1,8 +1,8 @@
 # AI Curriculum Gap Analyzer
 ### Career-Aligned Skill Gap Analysis & Personalized Learning Roadmap using Explainable AI
 
-> **Smart India Hackathon (SIH) / Third-Year B.Tech Computer Science & Engineering Innovation Project**  
-> Developed for Academic Curriculum Alignment, Explainable NLP Skill Mapping, and Deterministic Career Roadmap Planning.
+> **Explainable AI & Curriculum Analytics Platform**  
+> Built for Academic Curriculum Alignment, Explainable NLP Skill Mapping, and Deterministic Career Roadmap Planning.
 
 ---
 
@@ -119,7 +119,7 @@ $$\text{Priority Score } P_i = \text{Normalized Demand } (w_i / w_{\max}) \times
 
 ---
 
-## 5. Five-Minute Faculty Demonstration Script
+## 5. Five-Minute Walkthrough Script
 
 1. **Problem Statement (Landing Page):**
    - Open [http://localhost:5173/](http://localhost:5173/). Explain how syllabi contain course outcomes that do not explicitly map to practical industry skills.

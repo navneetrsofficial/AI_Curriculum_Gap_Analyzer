@@ -32,7 +32,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode, onToggleS
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-slate-800 bg-navy-950/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 w-full border-b border-slate-800 bg-navy-950">
       <div className="flex items-center justify-between h-16 px-4 md:px-6">
         {/* Brand */}
         <div className="flex items-center gap-3">
@@ -64,9 +64,6 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode, onToggleS
               <div className="flex items-center gap-2">
                 <span className="font-bold text-slate-100 text-sm md:text-base tracking-tight">
                   AI Curriculum Gap Analyzer
-                </span>
-                <span className="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-brand-500/10 text-brand-400 border border-brand-500/20">
-                  SIH Innovation
                 </span>
               </div>
               <p className="hidden md:block text-[11px] text-slate-400 font-normal">

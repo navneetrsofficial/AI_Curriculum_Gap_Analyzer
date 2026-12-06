@@ -244,14 +244,14 @@ export const SettingsPage: React.FC = () => {
         </div>
       </Card>
 
-      {/* Academic Disclosures & SIH Presentation Statement */}
+      {/* Academic Disclosures & System Scope Statement */}
       <Card className="p-5 bg-navy-950 border-slate-800 space-y-2 text-xs text-slate-400">
         <div className="flex items-center gap-2 text-slate-200 font-semibold text-sm">
           <ShieldCheck className="w-4 h-4 text-emerald-400" />
           <span>Academic Integrity & System Scope Statement</span>
         </div>
         <p className="leading-relaxed">
-          Developed as a third-year B.Tech CSE innovation prototype for Smart India Hackathon internal presentation.
+          Developed as an explainable AI curriculum analytics platform.
           The project emphasizes explainable AI/NLP, reproducible evaluation against lexical baselines, and transparent mathematical scoring.
           No metrics, user evaluations, or placement guarantees are fabricated.
         </p>
