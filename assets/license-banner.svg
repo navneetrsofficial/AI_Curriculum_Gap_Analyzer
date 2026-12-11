@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152" role="img" aria-label="Intellectual Property and Proprietary Notice - Copyright 2026 Navneet Sharma - All Rights Reserved">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111015" />
+      <stop offset="50%" stop-color="#141214" />
+      <stop offset="100%" stop-color="#17130e" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d27a" />
+      <stop offset="100%" stop-color="#c99a3b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="2" y="2" width="896" height="148" rx="12" fill="url(#bgGrad)" stroke="#5b4822" stroke-width="1.5" />
+
+  <!-- Subtle corner brackets -->
+  <path d="M18 30 L18 18 L30 18" fill="none" stroke="#8b6d2e" stroke-width="1.5" />
+  <path d="M870 18 L882 18 L882 30" fill="none" stroke="#8b6d2e" stroke-width="1.5" />
+  <path d="M18 122 L18 134 L30 134" fill="none" stroke="#8b6d2e" stroke-width="1.5" />
+  <path d="M870 134 L882 134 L882 122" fill="none" stroke="#8b6d2e" stroke-width="1.5" />
+
+  <!-- Shield + Lock Icon -->
+  <g transform="translate(52, 42)">
+    <path d="M28 2 L52 11 V31 C52 46 41 58 28 63 C15 58 4 46 4 31 V11 Z" fill="#1e1a12" stroke="url(#goldGrad)" stroke-width="2" />
+    <path d="M28 8 L46 15 V30 C46 42 38 51 28 56 C18 51 10 42 10 30 V15 Z" fill="none" stroke="#6d5626" stroke-width="1" />
+    <!-- Lock body -->
+    <rect x="20" y="29" width="16" height="13" rx="2.5" fill="none" stroke="url(#goldGrad)" stroke-width="1.8" />
+    <!-- Lock shackle -->
+    <path d="M23 29 V24 A5 5 0 0 1 33 24 V29" fill="none" stroke="url(#goldGrad)" stroke-width="1.8" />
+    <!-- Keyhole -->
+    <circle cx="28" cy="35.5" r="1.5" fill="url(#goldGrad)" />
+  </g>
+
+  <!-- Text Block -->
+  <text x="136" y="48" fill="#d9a84e" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2">
+    INTELLECTUAL PROPERTY &amp; PROPRIETARY NOTICE
+  </text>
+  <text x="136" y="80" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" font-weight="700">
+    Copyright &#169; 2026 Navneet Sharma
+  </text>
+  <text x="136" y="106" fill="#9ca3af" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="400">
+    Publicly visible for portfolio inspection and educational reference only. No reuse license granted.
+  </text>
+
+  <!-- Right Badge -->
+  <rect x="664" y="54" width="194" height="42" rx="8" fill="#1a150c" stroke="#8d6c2c" stroke-width="1.3" />
+  <text x="761" y="79" text-anchor="middle" fill="#eab354" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4">
+    ALL RIGHTS RESERVED
+  </text>
+</svg>
